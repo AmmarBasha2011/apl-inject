@@ -1,20 +1,20 @@
 {
-  "name": "inject",
-  "package": "inject",
-  "version": "1.0.0",
-  "title": "مكتبة inject — مكتبة inject للغة APL للغة APL",
-  "description": "مكتبة inject للغة APL. كلمات عربية للغة APL تلف حزمة inject.",
-  "entry": "inject_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "inject"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "inject"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-inject"
+ "name": "inject",
+ "package": "inject",
+ "version": "1.0.0",
+ "title": "مكتبة inject للغة APL",
+ "description": "مكتبة inject للغة APL. كلمات عربية للغة APL تلف حزمة inject.",
+ "entry": "inject_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "inject"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "inject"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-inject"
 }
