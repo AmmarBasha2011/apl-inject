@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة inject للغة APL
 
 مكتبة inject للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `inject`.
